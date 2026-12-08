@@ -1,48 +1,55 @@
 ---
+title: Home
 hide:
   - navigation
   - toc
 ---
 
-# Digital Doughnuts
+<div class="dd-hero" markdown>
 
-**Simple, thoughtful apps for iPhone, iPad, and Mac.**
+<p class="dd-eyebrow">Independent software · Lansing, Michigan</p>
 
-Digital Doughnuts (Digital Donuts LLC) is an independent software company in Lansing, Michigan, that
-designs, builds, and supports apps for Apple platforms. We focus on small, well-crafted tools that respect your time
-and your privacy.
+# Simple apps, <span class="dd-gradient">made with care.</span>
+
+<p class="dd-lead">Digital Doughnuts (Digital Donuts LLC) designs, builds, and supports
+small, well-crafted apps for iPhone, iPad, and Mac. They respect your time and your privacy.</p>
+
+[See our apps](apps.md){ .md-button .md-button--primary }
+[Get support](support.md){ .md-button }
+
+</div>
 
 <div class="grid cards" markdown>
 
--   :material-information-outline: **About us**
+-   :material-information-outline:{ .lg } **About us**
 
     ---
 
-    Who we are and how we work.
+    Who we are, what we build, and how we work.
 
     [:octicons-arrow-right-24: About](about.md)
 
--   :material-apps: **Our apps**
+-   :material-apps:{ .lg } **Our apps**
 
     ---
 
-    The apps we publish on the App Store.
+    Apps we publish on the App Store, starting with Check My EDD.
 
     [:octicons-arrow-right-24: Apps](apps.md)
 
--   :material-lifebuoy: **Support**
+-   :material-lifebuoy:{ .lg } **Support**
 
     ---
 
-    Questions, bug reports, or feedback.
+    Questions, bug reports, or feedback. We'll get back to you.
 
     [:octicons-arrow-right-24: Support](support.md)
 
--   :material-shield-lock-outline: **Privacy**
+-   :material-shield-lock-outline:{ .lg } **Privacy**
 
     ---
 
-    How we handle (and avoid collecting) your data.
+    No tracking, no ads, no selling data. Here's exactly what we do.
 
     [:octicons-arrow-right-24: Privacy Policy](privacy.md)
 
@@ -50,5 +57,4 @@ and your privacy.
 
 ## Contact
 
-- **Email:** [ch@dd.support](mailto:ch@dd.support)
-- **Web:** [www.dd.support](https://www.dd.support)
+Email [ch@dd.support](mailto:ch@dd.support), or visit the [Support](support.md) page.

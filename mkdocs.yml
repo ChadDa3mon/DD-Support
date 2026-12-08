@@ -6,26 +6,39 @@ copyright: Copyright &copy; 2026 Digital Donuts LLC (Digital Doughnuts). All rig
 
 theme:
   name: material
+  font: false            # system fonts: fast, and no requests to Google Fonts
+  logo: assets/favicon.svg
+  favicon: assets/favicon.svg
   palette:
-    - scheme: default
-      primary: pink
-      accent: amber
-      toggle:
-        icon: material/weather-night
-        name: Switch to dark mode
     - scheme: slate
-      primary: pink
-      accent: amber
+      primary: custom
+      accent: custom
       toggle:
         icon: material/weather-sunny
         name: Switch to light mode
-  icon:
-    logo: material/circle-double
-  favicon: assets/favicon.svg
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
   features:
     - navigation.tabs
+    - navigation.tabs.sticky
     - navigation.top
+    - navigation.instant
+    - navigation.instant.progress
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - toc.follow
     - content.code.copy
+
+extra_css:
+  - stylesheets/extra.css
+
+extra:
+  generator: false
 
 nav:
   - Home: index.md
