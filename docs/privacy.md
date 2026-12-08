@@ -7,6 +7,10 @@ This Privacy Policy explains how Digital Donuts LLC, doing business as Digital D
 information when you use our website at [www.dd.support](https://www.dd.support) and our
 mobile and desktop applications (together, the "Services").
 
+Some apps have their own privacy policy with app-specific details, listed on our
+[Apps](apps.md) page. Where an app's policy and this one differ, the app's policy applies to
+that app.
+
 Our short version: **we collect as little as we can, we don't sell your data, and we don't
 track you across other companies' apps or websites.**
 
@@ -30,6 +34,14 @@ Some apps may use Apple-provided, privacy-preserving diagnostics (such as crash 
 choose to share with developers through your device settings). These reports are
 anonymous and are used only to fix bugs.
 
+### Services you connect to
+
+Some apps work with an account you already have with another company (for example,
+**Check My EDD** works with your Tesla account). In those cases you sign in directly with
+that company, and your app talks **directly to that company's servers** from your device.
+That information does not pass through us, and that company handles it under its own
+privacy policy.
+
 ### Purchases
 
 In-app purchases and subscriptions are processed by Apple. We do not receive or store your
@@ -52,7 +64,8 @@ We use the limited information we receive to:
 
 ## How we share information
 
-We do not sell, rent, or trade your personal information. We share information only:
+We do not sell, rent, or trade your personal information. Apart from what your apps send
+directly to services you choose to connect (described above), we share information only:
 
 - With service providers that help us operate the Services (for example, our email
   provider), who may use it only on our behalf

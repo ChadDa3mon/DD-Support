@@ -2,12 +2,22 @@
 
 Here are the apps Digital Doughnuts publishes on the App Store.
 
-!!! info "Coming soon"
-    Our first apps are in development. Check back soon, or email
-    [ch@dd.support](mailto:ch@dd.support) to hear when they launch.
+## Check My EDD
+
+Keep an eye on your Tesla order. Check My EDD shows your estimated delivery date, order
+status, and delivery tasks, and lets you know when something changes, all without sending
+your data anywhere except Tesla.
+
+- **Platform:** iPhone
+- **App Store:** Coming soon
+- **Support:** [ch@dd.support](mailto:ch@dd.support)
+- **Privacy:** [Check My EDD Privacy Policy](apps/order-tracker-for-tesla/privacy.md)
+
+*Check My EDD is an independent app and is not affiliated with, endorsed by or sponsored by
+Tesla, Inc.*
 
 <!--
-Template for each app — copy and fill in once an app is live:
+Template for each new app:
 
 ## App Name
 
