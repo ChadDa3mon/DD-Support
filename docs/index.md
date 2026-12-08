@@ -7,6 +7,8 @@ hide:
 
 <div class="dd-hero" markdown>
 
+![Digital Doughnuts logo](assets/logo-hero.webp){ .dd-hero-logo width="560" height="560" }
+
 <p class="dd-eyebrow">Independent software · Lansing, Michigan</p>
 
 # Simple apps, <span class="dd-gradient">made with care.</span>
