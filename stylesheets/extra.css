@@ -3,67 +3,71 @@
    ========================================================================== */
 
 :root {
-  --dd-pink: #ff5c9a;
-  --dd-pink-soft: #ff8ab8;
-  --dd-pink-deep: #e0407e;
-  --dd-amber: #ffc857;
+  /* Sampled from site-logo.png */
+  --dd-primary: #19e0f5;       /* circuit glow cyan */
+  --dd-primary-soft: #7eeefb;
+  --dd-primary-deep: #0a8fab;  /* deep teal */
+  --dd-accent: #a288ec;        /* violet highlights */
+  --dd-on-primary: #03161d;    /* text on cyan buttons */
   --dd-radius: 14px;
   --dd-radius-sm: 10px;
 }
 
 /* Brand colors (primary: custom / accent: custom in mkdocs.yml) */
 [data-md-color-primary="custom"] {
-  --md-primary-fg-color: var(--dd-pink);
-  --md-primary-fg-color--light: var(--dd-pink-soft);
-  --md-primary-fg-color--dark: var(--dd-pink-deep);
-  --md-primary-bg-color: #ffffff;
-  --md-primary-bg-color--light: rgba(255, 255, 255, 0.7);
+  --md-primary-fg-color: var(--dd-primary);
+  --md-primary-fg-color--light: var(--dd-primary-soft);
+  --md-primary-fg-color--dark: var(--dd-primary-deep);
+  --md-primary-bg-color: var(--dd-on-primary);
+  --md-primary-bg-color--light: rgba(3, 22, 29, 0.7);
 }
 [data-md-color-accent="custom"] {
-  --md-accent-fg-color: var(--dd-amber);
-  --md-accent-fg-color--transparent: rgba(255, 200, 87, 0.12);
-  --md-accent-bg-color: #1a1300;
+  --md-accent-fg-color: var(--dd-accent);
+  --md-accent-fg-color--transparent: rgba(162, 136, 236, 0.12);
+  --md-accent-bg-color: #ffffff;
 }
 
 /* ---------- Dark scheme ---------- */
 [data-md-color-scheme="slate"] {
-  --md-hue: 228;
-  --md-default-bg-color: #0c0e13;
-  --md-default-bg-color--light: rgba(12, 14, 19, 0.54);
-  --md-default-bg-color--lighter: rgba(12, 14, 19, 0.26);
-  --md-default-bg-color--lightest: rgba(12, 14, 19, 0.07);
-  --md-default-fg-color: #e8eaf0;
-  --md-default-fg-color--light: #a8aec0;
-  --md-default-fg-color--lighter: #6c7388;
-  --md-default-fg-color--lightest: rgba(232, 234, 240, 0.08);
-  --md-typeset-color: #d6d9e3;
-  --md-typeset-a-color: var(--dd-pink-soft);
-  --md-code-bg-color: #151923;
-  --md-code-fg-color: #e3e6ee;
-  --md-footer-bg-color: #08090d;
-  --md-footer-bg-color--dark: #060709;
+  --md-hue: 210;
+  --md-default-bg-color: #08111d;   /* same navy as the logo background */
+  --md-default-bg-color--light: rgba(8, 17, 29, 0.54);
+  --md-default-bg-color--lighter: rgba(8, 17, 29, 0.26);
+  --md-default-bg-color--lightest: rgba(8, 17, 29, 0.07);
+  --md-default-fg-color: #e6f1f7;
+  --md-default-fg-color--light: #9db3c4;
+  --md-default-fg-color--lighter: #61788a;
+  --md-default-fg-color--lightest: rgba(230, 241, 247, 0.08);
+  --md-typeset-color: #d3e2ec;
+  --md-typeset-a-color: var(--dd-primary-soft);
+  --md-code-bg-color: #0e1b2a;
+  --md-code-fg-color: #e0eef6;
+  --md-footer-bg-color: #050b13;
+  --md-footer-bg-color--dark: #03080e;
   --md-shadow-z1: 0 4px 12px rgba(0, 0, 0, 0.35);
-  --md-admonition-bg-color: #12151d;
+  --md-admonition-bg-color: #0c1826;
 
-  --dd-surface: #12151d;
-  --dd-surface-hover: #171b25;
-  --dd-border: rgba(255, 255, 255, 0.07);
-  --dd-border-strong: rgba(255, 255, 255, 0.14);
-  --dd-glow: rgba(255, 92, 154, 0.18);
+  --dd-surface: #0c1826;
+  --dd-surface-hover: #102033;
+  --dd-border: rgba(25, 224, 245, 0.09);
+  --dd-border-strong: rgba(25, 224, 245, 0.2);
+  --dd-glow: rgba(25, 224, 245, 0.22);
+  --dd-glow-accent: rgba(162, 136, 236, 0.16);
 }
 
 /* ---------- Light scheme ---------- */
 [data-md-color-scheme="default"] {
-  --md-default-bg-color: #fbfaf8;
-  --md-typeset-a-color: var(--dd-pink-deep);
-  --md-footer-bg-color: #14161c;
-  --md-footer-bg-color--dark: #0e1015;
+  --md-default-bg-color: #f5f9fb;
+  --md-typeset-a-color: #08758c;
+  --md-footer-bg-color: #08111d;
+  --md-footer-bg-color--dark: #050b13;
 
   --dd-surface: #ffffff;
   --dd-surface-hover: #ffffff;
-  --dd-border: rgba(20, 22, 28, 0.08);
-  --dd-border-strong: rgba(20, 22, 28, 0.16);
-  --dd-glow: rgba(255, 92, 154, 0.14);
+  --dd-border: rgba(8, 17, 29, 0.08);
+  --dd-border-strong: rgba(8, 17, 29, 0.16);
+  --dd-glow: rgba(10, 143, 171, 0.16);
+  --dd-glow-accent: rgba(162, 136, 236, 0.14);
 }
 
 /* ---------- Typography ---------- */
@@ -119,7 +123,9 @@
   letter-spacing: -0.01em;
 }
 .md-header__button.md-logo img {
-  height: 1.5rem;
+  height: 1.7rem;
+  border-radius: 22%;
+  box-shadow: 0 0 0 1px var(--dd-border-strong), 0 0 12px -2px var(--dd-glow);
 }
 .md-tabs__link {
   font-size: 0.72rem;
@@ -128,7 +134,7 @@
 }
 .md-tabs__item--active .md-tabs__link,
 .md-tabs__link:hover {
-  color: var(--dd-pink);
+  color: var(--dd-primary);
   opacity: 1;
 }
 
@@ -153,6 +159,11 @@
 }
 
 /* ---------- Homepage hero ---------- */
+/* The glow behind the hero is wider than the content column; clip it so the
+   page never scrolls sideways. (clip, unlike hidden, keeps sticky tabs working.) */
+.md-main {
+  overflow-x: clip;
+}
 .dd-hero {
   position: relative;
   text-align: center;
@@ -166,10 +177,25 @@
   height: 22rem;
   background:
     radial-gradient(40% 60% at 35% 40%, var(--dd-glow), transparent 70%),
-    radial-gradient(35% 55% at 65% 35%, rgba(255, 200, 87, 0.12), transparent 70%);
+    radial-gradient(35% 55% at 65% 35%, var(--dd-glow-accent), transparent 70%);
   filter: blur(10px);
   z-index: -1;
   pointer-events: none;
+}
+.md-typeset .dd-hero-logo {
+  display: block;
+  width: clamp(9rem, 24vw, 13rem);
+  height: auto;
+  margin: 0 auto 1.2rem;
+  border-radius: 28%;
+  box-shadow: 0 0 0 1px var(--dd-border), 0 24px 60px -24px var(--dd-glow);
+}
+/* Dark mode: fade the image's square edges into the matching page background */
+[data-md-color-scheme="slate"] .md-typeset .dd-hero-logo {
+  border-radius: 0;
+  box-shadow: none;
+  -webkit-mask-image: radial-gradient(circle at 50% 50%, #000 58%, transparent 71%);
+  mask-image: radial-gradient(circle at 50% 50%, #000 58%, transparent 71%);
 }
 .md-typeset .dd-hero h1 {
   font-size: clamp(1.9rem, 4.5vw, 2.9rem);
@@ -178,7 +204,7 @@
   max-width: 18em;
 }
 .dd-gradient {
-  background: linear-gradient(90deg, var(--dd-pink) 0%, #ff8f7a 50%, var(--dd-amber) 100%);
+  background: linear-gradient(90deg, var(--dd-primary) 0%, #5fb8f2 50%, var(--dd-accent) 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -216,21 +242,21 @@
 .md-typeset .md-button:hover,
 .md-typeset .md-button:focus {
   background-color: var(--dd-surface-hover);
-  border-color: var(--dd-pink);
+  border-color: var(--dd-primary);
   color: var(--md-default-fg-color);
   transform: translateY(-1px);
 }
 .md-typeset .md-button--primary {
-  background: linear-gradient(135deg, var(--dd-pink) 0%, var(--dd-pink-deep) 100%);
+  background: linear-gradient(135deg, var(--dd-primary) 0%, #22b8e6 100%);
   border-color: transparent;
-  color: #fff;
-  box-shadow: 0 6px 20px -6px var(--dd-glow), 0 4px 14px -6px rgba(255, 92, 154, 0.6);
+  color: var(--dd-on-primary);
+  box-shadow: 0 6px 22px -6px var(--dd-glow), 0 4px 14px -6px rgba(25, 224, 245, 0.55);
 }
 .md-typeset .md-button--primary:hover,
 .md-typeset .md-button--primary:focus {
-  background: linear-gradient(135deg, var(--dd-pink-soft) 0%, var(--dd-pink) 100%);
+  background: linear-gradient(135deg, var(--dd-primary-soft) 0%, var(--dd-primary) 100%);
   border-color: transparent;
-  color: #fff;
+  color: var(--dd-on-primary);
 }
 
 /* ---------- Cards ---------- */
@@ -248,7 +274,7 @@
 .md-typeset .grid.cards > ul > li:hover,
 .md-typeset .grid > .card:hover {
   transform: translateY(-3px);
-  border-color: color-mix(in srgb, var(--dd-pink) 45%, transparent);
+  border-color: color-mix(in srgb, var(--dd-primary) 45%, transparent);
   box-shadow: 0 12px 32px -12px var(--dd-glow);
 }
 .md-typeset .grid.cards > ul > li > hr {
@@ -257,7 +283,7 @@
 }
 .md-typeset .grid.cards .twemoji,
 .md-typeset .grid.cards .lg {
-  color: var(--dd-pink);
+  color: var(--dd-primary);
 }
 
 /* ---------- Tables ---------- */
@@ -287,15 +313,15 @@
 }
 .md-typeset .admonition.info,
 .md-typeset details.info {
-  border-color: color-mix(in srgb, var(--dd-pink) 40%, transparent);
+  border-color: color-mix(in srgb, var(--dd-primary) 40%, transparent);
 }
 .md-typeset .info > .admonition-title,
 .md-typeset .info > summary {
-  background-color: color-mix(in srgb, var(--dd-pink) 10%, transparent);
+  background-color: color-mix(in srgb, var(--dd-primary) 10%, transparent);
 }
 .md-typeset .info > .admonition-title::before,
 .md-typeset .info > summary::before {
-  background-color: var(--dd-pink);
+  background-color: var(--dd-primary);
 }
 
 /* ---------- Footer ---------- */
@@ -312,7 +338,7 @@
 /* ---------- Sidebar (pages with a table of contents) ---------- */
 .md-nav__link--active,
 .md-nav__link:is(:focus, :hover) {
-  color: var(--dd-pink);
+  color: var(--dd-primary);
 }
 
 /* Respect users who prefer less motion */
