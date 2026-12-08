@@ -6,6 +6,9 @@ These Terms of Use ("Terms") govern your use of the website at
 [www.dd.support](https://www.dd.support) and the apps published by Digital Donuts LLC, doing business as
 Digital Doughnuts ("we", "us", or "our").
 
+Consulting services are governed by the separate written agreement for each engagement, not
+by these Terms.
+
 ## Apps from the App Store
 
 Our apps are licensed, not sold, to you. Your use of any app downloaded from the Apple App

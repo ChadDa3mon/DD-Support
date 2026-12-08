@@ -1,6 +1,6 @@
 site_name: Digital Doughnuts
 site_url: https://www.dd.support/
-site_description: Digital Doughnuts builds simple, privacy-friendly apps for Apple platforms.
+site_description: Digital Doughnuts is a technology consultancy in Lansing, Michigan, offering cybersecurity, automation, AI, and process improvement services for small businesses.
 site_author: Digital Doughnuts
 copyright: Copyright &copy; 2026 Digital Donuts LLC (Digital Doughnuts). All rights reserved.
 
@@ -43,9 +43,10 @@ extra:
 
 nav:
   - Home: index.md
-  - About: about.md
+  - Services: services.md
   - Apps: apps.md
-  - Support: support.md
+  - About: about.md
+  - Contact: support.md
   - Privacy Policy: privacy.md
   - Terms of Use: terms.md
 

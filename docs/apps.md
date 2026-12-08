@@ -1,6 +1,8 @@
 # Our Apps
 
-Here are the apps Digital Doughnuts publishes on the App Store.
+Alongside our consulting work, Digital Doughnuts builds and publishes small, focused apps for
+Apple platforms. Like everything we build, they're designed to be useful and to respect your
+privacy.
 
 ## Check My EDD
 

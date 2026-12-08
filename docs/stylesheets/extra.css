@@ -198,6 +198,7 @@
   mask-image: radial-gradient(circle at 50% 50%, #000 58%, transparent 71%);
 }
 .md-typeset .dd-hero h1 {
+  text-wrap: balance;
   font-size: clamp(1.9rem, 4.5vw, 2.9rem);
   line-height: 1.1;
   margin: 0.4em auto 0.5em;
@@ -284,6 +285,11 @@
 .md-typeset .grid.cards .twemoji,
 .md-typeset .grid.cards .lg {
   color: var(--dd-primary);
+}
+
+/* Two-column card grid (e.g. "Why work with us") */
+.md-typeset .grid.dd-cols-2 {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
 }
 
 /* ---------- Tables ---------- */

@@ -1,5 +1,6 @@
 ---
 title: Home
+description: Digital Doughnuts is a technology consultancy in Lansing, Michigan, helping small businesses with cybersecurity, automation, AI, and process improvement.
 hide:
   - navigation
   - toc
@@ -9,54 +10,113 @@ hide:
 
 ![Digital Doughnuts logo](assets/logo-hero.webp){ .dd-hero-logo width="560" height="560" }
 
-<p class="dd-eyebrow">Independent software · Lansing, Michigan</p>
+<p class="dd-eyebrow">Technology consulting · Lansing, Michigan</p>
 
-# Simple apps, <span class="dd-gradient">made with care.</span>
+# Technology that works <span class="dd-gradient">for your business.</span>
 
-<p class="dd-lead">Digital Doughnuts (Digital Donuts LLC) designs, builds, and supports
-small, well-crafted apps for iPhone, iPad, and Mac. They respect your time and your privacy.</p>
+<p class="dd-lead">Digital Doughnuts helps small businesses secure their systems, automate
+repetitive work, and put AI to practical use, drawing on more than 20 years of
+hands-on experience in IT and cybersecurity.</p>
 
-[See our apps](apps.md){ .md-button .md-button--primary }
-[Get support](support.md){ .md-button }
+[Explore our services](services.md){ .md-button .md-button--primary }
+[Get in touch](support.md){ .md-button }
 
 </div>
+
+## What we do
 
 <div class="grid cards" markdown>
 
--   :material-information-outline:{ .lg } **About us**
+-   :material-shield-lock-outline:{ .lg } **Cybersecurity**
 
     ---
 
-    Who we are, what we build, and how we work.
+    Security assessments, prioritized remediation, and practical defenses sized for a
+    small business budget.
 
-    [:octicons-arrow-right-24: About](about.md)
+    [:octicons-arrow-right-24: Cybersecurity](services.md#cybersecurity)
 
--   :material-apps:{ .lg } **Our apps**
+-   :material-cog-sync-outline:{ .lg } **Automation & Python**
 
     ---
 
-    Apps we publish on the App Store, starting with Check My EDD.
+    Custom scripts and integrations that take repetitive data entry, reporting, and
+    hand-offs off your team's plate.
+
+    [:octicons-arrow-right-24: Automation](services.md#automation)
+
+-   :material-brain:{ .lg } **AI consulting**
+
+    ---
+
+    Clear guidance on where large language models and other AI tools can actually help,
+    and where they can't.
+
+    [:octicons-arrow-right-24: AI consulting](services.md#ai)
+
+-   :material-chart-bell-curve-cumulative:{ .lg } **Process improvement**
+
+    ---
+
+    Lean and Six Sigma methods to find bottlenecks, reduce waste, and make results
+    consistent.
+
+    [:octicons-arrow-right-24: Process improvement](services.md#process-improvement)
+
+-   :material-cloud-outline:{ .lg } **Cloud**
+
+    ---
+
+    Planning, migration, and cost tuning so your systems are reliable and accessible
+    from anywhere.
+
+    [:octicons-arrow-right-24: Cloud](services.md#cloud)
+
+-   :material-cellphone-cog:{ .lg } **Software & apps**
+
+    ---
+
+    Purpose-built tools, including apps we publish for iPhone and other Apple platforms.
 
     [:octicons-arrow-right-24: Apps](apps.md)
 
--   :material-lifebuoy:{ .lg } **Support**
+</div>
+
+## Why work with us
+
+<div class="grid cards dd-cols-2" markdown>
+
+-   :material-check-decagram-outline:{ .lg } **Experience you can lean on**
 
     ---
 
-    Questions, bug reports, or feedback. We'll get back to you.
+    Two decades in technology, from frontline support to security and automation, applied
+    to the problems small businesses actually have.
 
-    [:octicons-arrow-right-24: Support](support.md)
-
--   :material-shield-lock-outline:{ .lg } **Privacy**
+-   :material-account-tie-outline:{ .lg } **Built around you**
 
     ---
 
-    No tracking, no ads, no selling data. Here's exactly what we do.
+    No off-the-shelf packages. Every engagement starts with understanding your business,
+    then solving the problems that matter most.
 
-    [:octicons-arrow-right-24: Privacy Policy](privacy.md)
+-   :material-open-source-initiative:{ .lg } **Open source first**
+
+    ---
+
+    Where it makes sense, we use proven open-source tools to keep licensing costs down
+    without cutting corners on quality.
+
+-   :material-map-marker-outline:{ .lg } **Local and accessible**
+
+    ---
+
+    Based in Lansing, Michigan, and happy to work face to face with businesses in the area,
+    or remotely anywhere.
 
 </div>
 
-## Contact
+## Let's talk
 
-Email [ch@dd.support](mailto:ch@dd.support), or visit the [Support](support.md) page.
+Have a problem you'd like solved, or a process that eats too much of your week? Email
+[ch@dd.support](mailto:ch@dd.support) or visit the [Contact](support.md) page.

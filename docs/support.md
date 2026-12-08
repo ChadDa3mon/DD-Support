@@ -1,13 +1,19 @@
-# Support
+# Contact & Support
 
-We're happy to help with any of our apps.
+Email **[ch@dd.support](mailto:ch@dd.support)** and we'll get back to you, usually within
+2 business days.
 
-## Contact us
+## Consulting inquiries
 
-Email **[ch@dd.support](mailto:ch@dd.support)** and we'll get back to you,
-usually within 2 business days.
+Interested in working together? Send a short note about your business and what you'd like
+to improve, whether that's security, automation, AI, processes, or something else. We'll
+follow up to set up a conversation. See [Services](services.md) for what we offer.
 
-To help us help you, please include:
+We're based in Lansing, Michigan, and work with clients both in person and remotely.
+
+## App support
+
+We're happy to help with any of our [apps](apps.md). To help us help you, please include:
 
 - The name of the app and its version (usually found in the app's Settings or About screen)
 - Your device model and iOS / iPadOS / macOS version
